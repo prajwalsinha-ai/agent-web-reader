@@ -1,0 +1,7 @@
+{
+  "name": "agent-web-reader",
+  "description": "Give your AI agent eyes: read GitHub, Reddit, YouTube, V2EX and login-walled sites, one JSON envelope",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/agent-web-reader"]
+}
