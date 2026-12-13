@@ -1,0 +1,11 @@
+{
+  "name": "agent-web-reader",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "agent-web-reader",
+      "source": "./",
+      "description": "One CLI, one JSON envelope, every platform"
+    }
+  ]
+}
